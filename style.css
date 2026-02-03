@@ -1,0 +1,21 @@
+h1 {
+  color: cyan
+}
+h1, h2, h3 {
+    font-family: Arial;
+}
+p {
+  color: green;
+}
+.highlight {
+  color: yellow
+}
+#minecraft {
+  color:chartreuse
+}
+div p {
+    color: blue;
+}
+a {
+  text-decoration: none; /* 移除底線 */
+}
